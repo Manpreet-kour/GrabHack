@@ -50,7 +50,3 @@ Thumbs.db
 # Logs
 *.log
 logs/
-
-# Heroku
-.env
-.env.local
